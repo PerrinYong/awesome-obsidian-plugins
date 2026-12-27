@@ -21,6 +21,7 @@ Take this into account.
 - [Obsidian to Anki](https://github.com/Pseudonium/Obsidian_to_Anki) - An anki integration plugin. Designed for efficient bulk exporting.
 - [Obsidian Charts](https://github.com/phibr0/obsidian-charts) - Create editable, interactive and animated Charts.
 - [HackerNews](https://github.com/arpitbbhayani/obsidian-hackernews) -  Periodically fetches and displays top stories from HackerNews in Obsidian.
+- [See the Forest Atlas](https://github.com/SeeTForest/seetheforest-obsidian-plugin) - Explore your vault as an interactive knowledge constellation, export personal knowledge cards, and play star mini-games to resurface old notes.
 
 ### Themes
 
